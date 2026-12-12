@@ -33,3 +33,7 @@ npm run build
 - Ikki ssenariyni nomlash va solishtirish.
 - Maqsad kalkulyatori va natijani hisoblashga o‘tkazish.
 - Saqlangan rejalar `localStorage` da; qayta ochish, nomini o‘zgartirish, tasdiq bilan o‘chirish.
+
+## Litsenziya
+
+MIT — batafsil [LICENSE](LICENSE) faylida.
